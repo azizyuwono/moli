@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "WebSearch",
+      "WebFetch(domain:openclaw.ai)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.theregister.com)",
+      "Bash(\"C:/Users/Aziz Yuwono/Documents/ai-agent-workspace/setup.sh\":*)"
+    ]
+  }
+}
